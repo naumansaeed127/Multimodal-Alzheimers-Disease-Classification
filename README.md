@@ -86,7 +86,7 @@ The project includes:
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/naumansaeed127/Multimodal-Alzheimers-Disease-Classification.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
 ### Step 2: Open the project folder
